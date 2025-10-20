@@ -1,0 +1,33 @@
+[package]
+name = "langgraph-examples"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.0", features = ["full"] }
+anyhow = "1.0"
+async-trait = "0.1"
+chrono = "0.4"
+
+[[example]]
+name = "simple_graph"
+path = "examples/simple_graph.rs"
+
+[[example]]
+name = "conditional_edges"
+path = "examples/conditional_edges.rs"
+
+[[example]]
+name = "chatbot"
+path = "examples/chatbot.rs"
+
+[[example]]
+name = "agent_workflow"
+path = "examples/agent_workflow.rs"
+
+[[example]]
+name = "visualize_graphs"
+path = "examples/visualize_graphs.rs"
+
